@@ -860,7 +860,7 @@
             ...(parsed.settings || {})
           }
         };
-        if (!appState.settings.pinHash) {
+        if (appState.settings.pinHash) {
           appState.settings.pinHash = DEFAULT_PIN_HASH;
         }
       } catch (e) { console.error(e); }
